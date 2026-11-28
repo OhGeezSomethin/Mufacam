@@ -7,6 +7,16 @@
     "display": "standalone",
     "icons": [
         {
+            "src": "images/logo32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "images/logo92.png",
+            "sizes": "92x92",
+            "type": "image/png"
+        },
+        {
             "src": "images/logo192.png",
             "sizes": "192x192",
             "type": "image/png"
