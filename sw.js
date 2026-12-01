@@ -1,15 +1,16 @@
-const CACHE_VER = "v1.0.2";
-const CACHE = `cache-m-cam-${CACHE_VER}`;
-const RUNTIME_VER = "v1.0.1";
-const RUNTIME = `runtime-m-cam-${RUNTIME_VER}`;
+const VER = "v1.0.3";
+const CACHE = `cache-m-cam-${VER}`;
+const RUNTIME = `runtime-m-cam-${VER}`;
+
 const CACHE_FILES = [
     "./",
     "./index.html",
     "./src/master.css",
     "./src/index.js",
     "./manifest.json",
+    "./images/logo.svg",
+    "./images/logo16.png",
     "./images/logo32.png",
-    "./images/logo92.png",
     "./images/logo192.png",
     "./images/logo512.png"
 ];
@@ -32,7 +33,7 @@ self.addEventListener("activate", e => {
             return Promise.all(cachesToDelete.map(cacheToDelete => {
                 return caches.delete(cacheToDelete);
             }));
-        }).then(() => self.clients.clain())
+        }).then(() => self.clients.claim())
     );
 });
 
